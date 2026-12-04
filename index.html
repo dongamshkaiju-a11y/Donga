@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta name="google-site-verification" content="E2m5Ew4wEdILTTtINZODOuREIF-yWQDuoMcJ0y7P384" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دونجا | محمد دونجا - الصفحة الشخصية</title>
+<meta name="description" content="الصفحة الشخصية لمحمد حسن المعروف باسم دونجا، DONGA. تعرّف على نبذة عنه ومعرض الصور وطرق التواصل.">
+<meta name="keywords" content="دونجا, محمد دونجا, محمد حسن, DONGA, Donga Profile">
+<meta name="robots" content="index, follow">
+<meta name="author" content="محمد حسن - دونجا">
+<meta property="og:type" content="website">
+<meta property="og:title" content="دونجا | محمد دونجا">
+<meta property="og:description" content="الصفحة الشخصية لمحمد حسن المعروف باسم دونجا.">
+<meta property="og:locale" content="ar_EG">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080808;color:#f5f5f5;padding:24px;min-height:100vh}
+.page{max-width:900px;margin:auto;position:relative;overflow:hidden;border:1px solid #3a2020;border-radius:24px;background:radial-gradient(ellipse at 50% 0%,#251010,#101010 55%,#080808);padding:34px}
+.fx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.content{position:relative;z-index:1}
+header{text-align:center;margin-bottom:32px}
+h1{font-size:clamp(42px,9vw,68px);letter-spacing:8px;color:#a92727;direction:ltr;text-shadow:0 0 22px #5a0808}
+.kicker{color:#aaa;letter-spacing:4px;font-size:12px;margin-top:8px;direction:ltr}
+.rule{width:70px;height:3px;background:#a92727;margin:18px auto}
+h2{color:#c44b4b;font-size:21px;margin-bottom:16px}
+.panel{background:#101010cc;border:1px solid #382323;border-radius:18px;padding:24px;margin:18px 0}
+.info{line-height:2.2;color:#ddd}
+.info strong{color:#eee}
+.about{line-height:2;color:#ccc}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gallery button{border:1px solid #4b2525;background:#080808;border-radius:14px;padding:0;overflow:hidden;cursor:pointer;min-height:150px}
+.gallery img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .35s}
+.gallery button:hover img{transform:scale(1.04)}
+.caption{font-size:12px;color:#aaa;margin-top:12px}
+footer{text-align:center;color:#9c7777;font-size:12px;letter-spacing:2px;margin-top:26px;direction:ltr}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.actions button,.close{border:1px solid #9e3434;background:#170b0b;color:#fff;padding:11px 16px;border-radius:12px;cursor:pointer;min-height:44px}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.bubble{position:absolute;bottom:-35px;border-radius:50%;border:1px solid #78202088;background:radial-gradient(circle at 30% 25%,#84232399,#300707 65%,#100505);box-shadow:inset -3px -4px 8px #0009;animation:floatUp linear forwards}
+.drop{position:absolute;top:-20px;width:3px;height:15px;border-radius:50%;background:linear-gradient(transparent,#701010,#a32626);opacity:.55;animation:fall linear forwards}
+@keyframes floatUp{to{transform:translateY(-850px) translateX(24px);opacity:0}}
+@keyframes fall{to{transform:translateY(850px) scaleY(1.5);opacity:0}}
+.lightbox{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(92vw,900px);max-height:82vh;object-fit:contain;border:1px solid #713030;border-radius:12px}
+.close{position:absolute;top:18px;left:18px}
+@media(max-width:560px){body{padding:10px}.page{padding:22px 15px}.gallery img{height:190px}.panel{padding:18px}}
+@media(prefers-reduced-motion:reduce){.bubble,.drop,.gallery img{animation:none;transition:none}}
+
+.contacts .contact-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.contacts .contact-btn{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border:1px solid #383838;border-radius:13px;background:linear-gradient(145deg,#171717,#050505);color:#f3f3f3;text-decoration:none;box-shadow:inset 0 1px 0 #ffffff0b;transition:border-color .2s,background .2s,transform .2s}
+.contacts .contact-btn:hover{border-color:#702626;background:linear-gradient(145deg,#211313,#080808);transform:translateY(-2px)}
+.contacts .contact-label{font-weight:700}
+.contacts .contact-arrow{color:#a94a4a;font-size:20px}
+@media(max-width:480px){.contacts .contact-buttons{grid-template-columns:1fr}}
+
+
+
+.scare-overlay{
+  position:fixed;inset:0;z-index:999999;display:flex;align-items:center;justify-content:center;
+  padding:24px;background:transparent;opacity:0;visibility:hidden;pointer-events:none;
+}
+.scare-overlay.show{visibility:visible;animation:scareIn .35s ease-out forwards}
+.scare-overlay.hide{animation:scareOut .45s ease-in forwards}
+.scare-message{
+  position:relative;max-width:95%;text-align:center;color:#260303;
+  font-size:clamp(26px,7vw,52px);font-weight:1000;line-height:1.6;-webkit-text-stroke:1.2px #160000;
+  text-shadow:0 0 5px #8b1111,0 0 18px #510000;
+  animation:scarePulse 1.2s ease-in-out infinite alternate;
+}
+.scare-drip{position:absolute;top:calc(50% + 35px);width:5px;height:0;border-radius:0 0 8px 8px;
+  background:linear-gradient(#570000,#a31313);box-shadow:0 0 9px #650000;opacity:0}
+.drip-one{left:calc(50% - 95px);animation:dripFall 1.15s ease-in .15s infinite}
+.drip-two{left:50%;animation:dripFall 1.45s ease-in .55s infinite}
+.drip-three{left:calc(50% + 105px);animation:dripFall 1.25s ease-in .3s infinite}
+@keyframes scareIn{from{opacity:0}to{opacity:1}}
+@keyframes scareOut{from{opacity:1}to{opacity:0;visibility:hidden}}
+@keyframes scarePulse{from{filter:blur(.4px);transform:scale(.99)}to{filter:blur(0);transform:scale(1.015)}}
+@keyframes dripFall{0%{height:0;opacity:0;transform:translateY(0)}20%{opacity:.95}85%{opacity:.9}100%{height:42px;opacity:0;transform:translateY(48px)}}
+@media(prefers-reduced-motion:reduce){
+  .scare-overlay.show,.scare-overlay.hide{animation:none}
+  .scare-overlay.show{opacity:1;visibility:visible}
+  .scare-overlay.hide{opacity:0;visibility:hidden}
+  .scare-message,.scare-drip{animation:none}
+}
+
+</style>
+</head>
+<body>
+<main class="page">
+<div class="fx" id="fx" aria-hidden="true"></div>
+<div class="content">
+<header>
+<div class="kicker">PERSONAL PROFILE</div>
+<h1>DONGA</h1>
+<div class="rule"></div>
+<p class="kicker">BE DIFFERENT • BE YOURSELF</p>
+</header>
+<section class="panel">
+<h2>المعلومات الشخصية</h2>
+<div class="info">
+<p><strong>الاسم الحقيقي:</strong> محمد حسن</p>
+<p><strong>اسم الشهرة:</strong> دونجا</p>
+<p><strong>العمر:</strong> 17 سنة</p>
+<p><strong>مكان الميلاد:</strong> القاهرة – مصر</p>
+</div>
+</section>
+<section class="panel">
+<h2>نبذة عني</h2>
+<p class="about">أنا محمد حسن، المعروف باسم دونجا، شاب من القاهرة، أؤمن بأن لكل شخص بصمته الخاصة. أسعى إلى تطوير نفسي واكتساب خبرات جديدة وصناعة مستقبل يعكس طموحاتي وشخصيتي.</p>
+</section>
+<section class="panel">
+<h2>معرض الصور</h2>
+<div class="gallery">
+<button type="button" aria-label="عرض الصورة الأولى"><img src="photo-1.jpg" alt="صورة دونجا الأولى"></button>
+<button type="button" aria-label="عرض الصورة الثانية"><img src="photo-2.jpg" alt="صورة دونجا الثانية"></button>
+<button type="button" aria-label="عرض الصورة الثالثة"><img src="photo-3.jpg" alt="صورة دونجا الثالثة"></button>
+<button type="button" aria-label="عرض الصورة الرابعة"><img src="photo-4.jpg" alt="صورة دونجا الرابعة"></button>
+</div>
+<p class="caption">اضغط على أي صورة لعرضها بحجم أكبر.</p>
+</section>
+
+<section class="panel contacts">
+  <h2>أرقام التواصل</h2>
+  <div class="contact-buttons">
+    <a class="contact-btn" href="https://wa.me/201002997306" target="_blank" rel="noopener noreferrer">
+      <span class="contact-label">الرقم الشخصي</span>
+      <span class="contact-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="contact-btn" href="https://wa.me/12843402904" target="_blank" rel="noopener noreferrer">
+      <span class="contact-label">رقم الشغل</span>
+      <span class="contact-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+</section>
+<footer>DONGA © 2026</footer>
+</div>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+<button class="close" id="close" type="button">إغلاق ✕</button>
+<img id="large" alt="الصورة المختارة">
+</div>
+<div id="donga-scare-overlay" class="scare-overlay" aria-hidden="true">
+  <div class="scare-message">اقفل الموقع بسرعة... أنا شايفك</div>
+  <span class="scare-drip drip-one"></span>
+  <span class="scare-drip drip-two"></span>
+  <span class="scare-drip drip-three"></span>
+</div>
+<script>
+(()=>{
+const fx=document.getElementById('fx');
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let active=!reduced, rain=true;
+function particle(kind){
+ const el=document.createElement('i');el.className=kind;
+ el.style.left=(Math.random()*100)+'%';
+ if(kind==='bubble'){const size=9+Math.random()*23;el.style.width=size+'px';el.style.height=size+'px';el.style.animationDuration=(10+Math.random()*9)+'s';}
+ else{el.style.animationDuration=(6+Math.random()*5)+'s';}
+ fx.appendChild(el);setTimeout(()=>el.remove(),20000);
+}
+const timer=setInterval(()=>{if(!active)return;particle('bubble');if(rain&&Math.random()<.22)particle('drop');},700);
+
+const scareOverlay=document.getElementById('donga-scare-overlay');
+if(scareOverlay){
+  window.setTimeout(()=>{
+    scareOverlay.classList.add('show');
+    scareOverlay.setAttribute('aria-hidden','false');
+    window.setTimeout(()=>{
+      scareOverlay.classList.remove('show');
+      scareOverlay.classList.add('hide');
+      scareOverlay.setAttribute('aria-hidden','true');
+    },10000);
+  },10000);
+}
+
+const box=document.getElementById('lightbox'),large=document.getElementById('large');
+document.querySelectorAll('.gallery button').forEach(btn=>btn.addEventListener('click',()=>{large.src=btn.querySelector('img').src;large.alt=btn.querySelector('img').alt;box.classList.add('open');}));
+function closeBox(){box.classList.remove('open');large.removeAttribute('src');}
+document.getElementById('close').addEventListener('click',closeBox);
+box.addEventListener('click',e=>{if(e.target===box)closeBox();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox();});
+})();
+</script>
+
+
+</html>
